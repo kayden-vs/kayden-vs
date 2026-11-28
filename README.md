@@ -7,7 +7,7 @@
     Back-end Developer
 </h3>
 
-Backend engineer in the making. I like systems that have to actually work.
+I build things on the backend, mostly with Go.
 
 I spend most of my time building things that live behind the UI - APIs, services, data pipelines, proxies, and the occasional system that has no business being as complicated as I made it.
 
