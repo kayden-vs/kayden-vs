@@ -72,7 +72,7 @@ I learn best by building, breaking, profiling, and rebuilding things.
 
 ### A little about me
 
-I'm pursuing a B.Tech in Computer Science & Engineering at Techno Main Salt Lake, Kolkata.
+I'm a final-year B.Tech student pursuing Computer Science and Engineering at Techno Main Salt Lake, Kolkata.
 
 Outside of programming, I spend some of my time studying and trading forex. I enjoy the analytical side of it - understanding market behaviour, testing ideas, and thinking about risk and probabilities.
 
