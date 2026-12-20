@@ -10,13 +10,9 @@
 
 ## A little about what I do
 
-I build things on the backend, mostly with **Go**.
+I write backend software mostly in **Go**, and I have a habit of making side projects more complicated than they need to be.
 
-I spend most of my time building things that live behind the UI — APIs, microservices, data pipelines, proxies, and the occasional system that has no business being as complicated as I made it.
-
-Lately, I've been particularly interested in distributed systems, networking, concurrency, databases, and backend architecture.
-
-I learn best by building, breaking, profiling, and rebuilding things.
+I also contribute to [open source](https://github.com/search?q=author%3Akayden-vs+is%3Apr+is%3Amerged+is%3Apublic+-user%3Akayden-vs&type=pullrequests) when I can.
 
 ## My usual toolbox
 
@@ -70,14 +66,6 @@ I learn best by building, breaking, profiling, and rebuilding things.
     </td>
   </tr>
 </table>
-
-## A few things I've learned
-
-> The fastest system is often the one doing less work.
-
-> Concurrency gets interesting when you stop thinking only about threads and start thinking about shared state.
-
-> You understand a system much better once you've had to debug one of its failure modes.
 
 ## Beyond the code
 
