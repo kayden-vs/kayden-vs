@@ -71,7 +71,7 @@ I also contribute to [open source](https://github.com/search?q=author%3Akayden-v
 
 I'm a final-year B.Tech student pursuing Computer Science and Engineering at Techno Main Salt Lake, Kolkata.
 
-Outside of programming, I spend some of my time studying and trading forex. I enjoy the analytical side of it — understanding market behaviour, testing ideas, and thinking about risk and probabilities.
+Outside of programming, I spend some of my time studying and trading forex. I enjoy the analytical side of it - understanding market behaviour, testing ideas, and thinking about risk and probabilities.
 
 I also do competitive programming from time to time, mostly because solving a problem in an empty editor is a nice change of pace from debugging one in a real codebase.
 
